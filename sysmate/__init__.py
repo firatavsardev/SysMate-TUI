@@ -1,0 +1,1 @@
+"""SysMate TUI package."""
